@@ -1,0 +1,54 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Dec  9 07:28:24 2026
+[*]
+[dumpfile] "/mnt/c/Users/mayal/OneDrive/Logic of Love Final project/Logic-of-Love/logic.vcd"
+[dumpfile_mtime] "Wed Dec  9 07:00:12 2026"
+[dumpfile_size] 482464
+[savefile] "/mnt/c/Users/mayal/OneDrive/Logic of Love Final project/Logic-of-Love/Logic_of_Love_Waveforms.gtkw"
+[timestart] 4112000
+[size] 1920 1140
+[pos] -1 -1
+*-11.548519 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] testbench.
+[sst_width] 297
+[signals_width] 126
+[sst_expanded] 1
+[sst_vpaned_height] 345
+@22
+testbench.a[15:0]
+testbench.active[15:0]
+testbench.b[15:0]
+@28
+testbench.bit_b
+testbench.e
+testbench.eligible
+testbench.f
+testbench.g
+testbench.gt
+testbench.h
+@420
+testbench.i
+testbench.j
+@25
+testbench.maximum[5:0]
+@28
+testbench.p[1:0]
+@22
+testbench.pa[31:0]
+testbench.pb[31:0]
+testbench.ra[15:0]
+testbench.rb[15:0]
+@24
+testbench.score[5:0]
+@22
+testbench.sum[5:0]
+@28
+testbench.u
+@22
+testbench.wa[15:0]
+testbench.wb[15:0]
+testbench.x[5:0]
+testbench.y[5:0]
+[pattern_trace] 1
+[pattern_trace] 0
