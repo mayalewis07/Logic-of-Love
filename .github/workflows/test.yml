@@ -1,14 +1,33 @@
 name: Circuit verification
+
 on: [push, pull_request, workflow_dispatch]
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y iverilog
-      - run: iverilog -g2012 -s testbench -o sim advanced.v testbench.v && vvp sim
-      - run: node test-browser.cjs
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+
+      - name: Test combinational logic
+        run: |
+          iverilog -g2012 -s testbench -o sim advanced.v testbench.v
+          vvp sim
+
+      - name: Test sequential logic
+        run: |
+          iverilog -g2012 -s sequential_testbench -o seq_sim advanced.v sequential.v sequential_testbench.v
+          vvp seq_sim
+
+      - name: Test browser logic
+        run: node test-browser.cjs
+
       - uses: actions/upload-artifact@v4
         with:
-          name: waveform
-          path: logic.vcd
+          name: waveforms
+          path: |
+            logic.vcd
+            sequential.vcd
