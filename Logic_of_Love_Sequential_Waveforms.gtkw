@@ -1,0 +1,51 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Thu Dec 10 05:29:15 2026
+[*]
+[dumpfile] "/mnt/c/Users/mayal/OneDrive/Logic of Love Final project/Logic-of-Love/sequential.vcd"
+[dumpfile_mtime] "Thu Dec 10 05:19:54 2026"
+[dumpfile_size] 88352
+[savefile] "/mnt/c/Users/mayal/OneDrive/Logic of Love Final project/Logic-of-Love/Logic_of_Love_Sequential_Waveforms.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-16.039246 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] sequential_testbench.
+[sst_width] 297
+[signals_width] 182
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@22
+sequential_testbench.active_mask[15:0]
+@28
+sequential_testbench.begin_scan
+@25
+sequential_testbench.best_i[2:0]
+sequential_testbench.best_j[2:0]
+sequential_testbench.best_max[5:0]
+sequential_testbench.best_score[5:0]
+@28
+sequential_testbench.clk
+sequential_testbench.eligible
+sequential_testbench.has_best
+@25
+sequential_testbench.i[2:0]
+sequential_testbench.j[2:0]
+sequential_testbench.maximum[5:0]
+sequential_testbench.pairs[5:0]
+sequential_testbench.player_count[3:0]
+@28
+sequential_testbench.reset
+@22
+sequential_testbench.response[4:0]
+@25
+sequential_testbench.score[5:0]
+@28
+sequential_testbench.start
+sequential_testbench.state[1:0]
+sequential_testbench.write_en
+sequential_testbench.write_player[2:0]
+@22
+sequential_testbench.write_question[3:0]
+[pattern_trace] 1
+[pattern_trace] 0
